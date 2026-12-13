@@ -46,7 +46,7 @@ export KAGGLE_API_TOKEN="your Kaggle token"
 export HF_TOKEN="your Hugging Face read token"
 
 cd /workspace
-git clone https://github.com/YOUR_GITHUB_USERNAME/hobela-hw4.git
+git clone https://github.com/MaksHobela/hobela-hw4.git
 cd hobela-hw4/notebooks
 
 pip install -q --ignore-installed PyJWT
